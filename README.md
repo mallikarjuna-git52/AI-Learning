@@ -1,2 +1,54 @@
-# AI-Learning
-Hands-on AI, Machine Learning, Generative AI and AI Agents learning journey.
+# AI Learning Journey
+
+A hands-on learning journey covering Artificial Intelligence, Machine Learning, Generative AI, and AI Agents.
+
+The goal is to build practical AI knowledge through consistent learning, hands-on experiments, documentation, and real-world projects.
+
+## Learning Approach
+
+**Learn → Practise → Document → Publish**
+
+- Learn concepts step by step.
+- Practise with hands-on exercises.
+- Document important concepts and learnings.
+- Publish progress and projects on GitHub.
+
+## Repository Structure
+
+```text
+AI-Learning/
+├── Roadmap/
+├── Python/
+├── Machine-Learning/
+├── Generative-AI/
+├── AI-Agents/
+├── Projects/
+└── Notes/
+```
+
+## Learning Roadmap
+
+1. AI Fundamentals
+2. Python for AI
+3. Mathematics and Statistics Fundamentals
+4. Machine Learning
+5. Deep Learning
+6. Generative AI and Large Language Models
+7. Prompt Engineering
+8. Retrieval-Augmented Generation (RAG)
+9. AI Agents and Agentic AI
+10. Hands-on AI Projects
+
+## Daily Learning Progress
+
+| Day | Topic | Status |
+|---|---|---|
+| Day 1 | AI Fundamentals | Completed |
+
+## Projects
+
+Hands-on projects and experiments will be added as learning progresses.
+
+## Goal
+
+Build practical AI skills and develop the ability to design, build, and deploy AI-powered applications.
