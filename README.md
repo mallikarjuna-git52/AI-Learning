@@ -41,20 +41,6 @@ AI-Learning/
 
 ## Daily Learning Progress
 
-| Day | Topic | Status |
-|---|---|---|
-| Day 1 | AI Fundamentals | Completed |
-
-## Projects
-
-Hands-on projects and experiments will be added as learning progresses.
-
-## Goal
-
-Build practical AI skills and develop the ability to design, build, and deploy AI-powered applications.
-
-## Learning Progress
-
 ### Day 1 – AI Fundamentals
 - Learned AI, ML, Deep Learning and Generative AI.
 - Understood Large Language Models (LLMs).
@@ -67,3 +53,13 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 - Learned conditional statements (if, elif, else).
 - Created interactive Python programs.
 - Completed MCQ assessment (5/5).
+
+## Projects
+
+Hands-on projects and experiments will be added as learning progresses.
+
+## Goal
+
+Build practical AI skills and develop the ability to design, build, and deploy AI-powered applications.
+
+## Learning Progress
