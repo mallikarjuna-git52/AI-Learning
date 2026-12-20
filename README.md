@@ -47,12 +47,26 @@ AI-Learning/
 - Completed MCQ assessment (5/5).
 
 ### Day 2 – Python Fundamentals
+
+**Part 1 – Python Basics**
 - Verified Python 3.12.3 installation.
 - Learned Python syntax, variables and data types.
 - Practised arithmetic operators.
 - Learned conditional statements (if, elif, else).
 - Created interactive Python programs.
 - Completed MCQ assessment (5/5).
+
+**Part 2 – Python Loops**
+- Learned for and while loops.
+- Practised range() and loop iterations.
+- Understood break and continue statements.
+- Learned nested loops.
+- Practised pattern printing using nested loops.
+- Created multiplication tables using for loops.
+- Completed practical coding challenges.
+- Completed revision assessment (4/5).
+
+**Status: Day 2 Completed.**
 
 ## Projects
 
@@ -63,3 +77,6 @@ Hands-on projects and experiments will be added as learning progresses.
 Build practical AI skills and develop the ability to design, build, and deploy AI-powered applications.
 
 ## Learning Progress
+
+- Day 1: AI Fundamentals – Completed.
+- Day 2: Python Fundamentals – Completed.
