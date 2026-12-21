@@ -46,6 +46,8 @@ AI-Learning/
 - Understood Large Language Models (LLMs).
 - Completed MCQ assessment (5/5).
 
+**Status: Day 1 Completed.**
+
 ### Day 2 – Python Fundamentals
 
 **Part 1 – Python Basics**
@@ -68,6 +70,20 @@ AI-Learning/
 
 **Status: Day 2 Completed.**
 
+### Day 3 – Python Fundamentals: Collections
+
+- Learned Python Lists and practised adding, removing and accessing elements.
+- Learned Tuples and understood immutability.
+- Learned Sets and practised adding and removing unique elements.
+- Understood automatic duplicate removal in Sets.
+- Learned Dictionaries and key-value pairs.
+- Practised accessing, adding and updating dictionary values.
+- Explored nested collections using Lists inside Dictionaries.
+- Completed hands-on exercises for all four collections.
+- Completed revision assessment (4.5/5).
+
+**Status: Day 3 Completed.**
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
@@ -80,3 +96,4 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 
 - Day 1: AI Fundamentals – Completed.
 - Day 2: Python Fundamentals – Completed.
+- Day 3: Python Collections – Completed.
