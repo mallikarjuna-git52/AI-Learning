@@ -84,6 +84,20 @@ AI-Learning/
 
 **Status: Day 3 Completed.**
 
+### Day 4 – Python Functions
+
+- Learned how to define and call reusable Python functions.
+- Practised function parameters and arguments.
+- Understood the difference between `print()` and `return`.
+- Learned how to return values from functions.
+- Practised default arguments and keyword arguments.
+- Learned variable-length positional arguments using `*args`.
+- Learned variable-length keyword arguments using `**kwargs`.
+- Built a Student Performance System using functions and variable-length arguments.
+- Completed revision assessment (5/5).
+
+**Status: Day 4 Completed.**
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
@@ -97,3 +111,4 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 - Day 1: AI Fundamentals – Completed.
 - Day 2: Python Fundamentals – Completed.
 - Day 3: Python Collections – Completed.
+- Day 4: Python Functions – Completed.
