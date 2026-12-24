@@ -98,6 +98,34 @@ AI-Learning/
 
 **Status: Day 4 Completed.**
 
+### Day 5 – Mathematics and Statistics Fundamentals for AI
+
+**Part 1 – Linear Algebra**
+- Learned Scalars and understood single numerical values.
+- Learned Vectors and practised ordered collections of numbers.
+- Learned Matrices and understood rows and columns.
+- Practised accessing individual matrix elements using Python.
+
+**Part 2 – Statistics**
+- Learned Mean, Median and Mode.
+- Practised calculating statistical values using Python.
+- Understood Variance and Standard Deviation.
+- Learned how data values are distributed around their mean.
+
+**Part 3 – Probability**
+- Learned basic probability concepts and formulas.
+- Calculated coin toss probabilities.
+- Calculated dice roll probabilities.
+- Understood probability using two-coin toss experiments.
+- Implemented probability calculations using Python.
+
+- Created and executed three Python practical programs:
+  - `linear_algebra.py`
+  - `statistics.py`
+  - `probability.py`
+
+**Status: Day 5 Completed.**
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
@@ -112,3 +140,4 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 - Day 2: Python Fundamentals – Completed.
 - Day 3: Python Collections – Completed.
 - Day 4: Python Functions – Completed.
+- Day 5: Mathematics and Statistics Fundamentals – Completed.
