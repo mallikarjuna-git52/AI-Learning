@@ -142,6 +142,37 @@ AI-Learning/
 
 **Status: Day 6 Completed.**
 
+### Day 6 – Part 2 – December 25, 2026: Pandas Fundamentals
+
+1. **Pandas Introduction**
+   - Learned the purpose of Pandas in Data Science and Machine Learning.
+   - Installed Pandas 3.1.2 inside the Python virtual environment.
+
+2. **Pandas Series and DataFrames**
+   - Created Pandas Series and accessed elements using indexes.
+   - Created DataFrames using dictionaries.
+   - Selected columns and filtered rows using conditions.
+
+3. **CSV File Handling**
+   - Created and loaded a student dataset using `pd.read_csv()`.
+   - Explored datasets using `head()`, `info()`, and `describe()`.
+
+4. **Data Manipulation**
+   - Added new columns.
+   - Sorted records using `sort_values()`.
+   - Checked missing values using `isnull().sum()`.
+
+5. **Practical Implementation**
+   - Created `Python/pandas_basics.py`.
+   - Created `Python/students.csv`.
+   - Successfully executed all Pandas practical exercises.
+
+6. **Knowledge Assessment**
+   - Completed 5 MCQs.
+   - Score: 5/5 (100%).
+
+**Outcome:** Successfully completed Pandas fundamentals with practical implementation and documentation.
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
