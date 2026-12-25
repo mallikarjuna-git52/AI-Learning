@@ -126,6 +126,22 @@ AI-Learning/
 
 **Status: Day 5 Completed.**
 
+### Day 6 – NumPy Fundamentals
+
+- Learned what NumPy is and its importance in Artificial Intelligence and Machine Learning.
+- Installed NumPy 2.5.5 inside a Python virtual environment.
+- Learned about NumPy's N-dimensional array (`ndarray`).
+- Created and practised one-dimensional and two-dimensional arrays.
+- Explored array properties: `dtype`, `ndim`, `shape` and `size`.
+- Practised array indexing and slicing.
+- Performed mathematical operations: addition, subtraction, multiplication and division.
+- Learned element-wise operations and vectorization.
+- Practised aggregate functions: `sum()`, `mean()`, `max()` and `min()`.
+- Created and executed `numpy_basics.py`.
+- Completed revision assessment (5/5).
+
+**Status: Day 6 Completed.**
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
@@ -141,3 +157,4 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 - Day 3: Python Collections – Completed.
 - Day 4: Python Functions – Completed.
 - Day 5: Mathematics and Statistics Fundamentals – Completed.
+- Day 6: NumPy Fundamentals – Completed.
