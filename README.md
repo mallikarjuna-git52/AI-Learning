@@ -173,6 +173,38 @@ AI-Learning/
 
 **Outcome:** Successfully completed Pandas fundamentals with practical implementation and documentation.
 
+### Day 7 – December 26, 2026: Matplotlib Fundamentals
+
+1. **Introduction to Matplotlib**
+   - Learned the importance of data visualization in AI and Machine Learning.
+   - Installed Matplotlib 3.11.2 inside the Python virtual environment.
+
+2. **Data Visualization**
+   - Created line charts to visualize monthly sales trends.
+   - Created bar charts to compare product sales.
+   - Created pie charts to understand percentage distribution.
+   - Created histograms to understand numerical data distribution.
+   - Created scatter plots to identify relationships between variables.
+
+3. **Matplotlib Functions**
+   - Practised `plt.plot()`, `plt.bar()`, `plt.pie()`, `plt.hist()` and `plt.scatter()`.
+   - Used `plt.title()`, `plt.xlabel()`, `plt.ylabel()` and `plt.show()`.
+
+4. **Important Concepts**
+   - Learned Figure, Axes and Axis.
+   - Understood positive, negative and no correlation.
+   - Learned that correlation does not necessarily mean causation.
+
+5. **Practical Implementation**
+   - Created `Python/matplotlib_basics.py`.
+   - Successfully executed all five visualization exercises.
+
+6. **Knowledge Assessment**
+   - Completed 5 MCQs.
+   - Score: 5/5 (100%).
+
+**Outcome:** Successfully completed Matplotlib fundamentals with practical implementation and documentation.
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
@@ -188,4 +220,5 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 - Day 3: Python Collections – Completed.
 - Day 4: Python Functions – Completed.
 - Day 5: Mathematics and Statistics Fundamentals – Completed.
-- Day 6: NumPy Fundamentals – Completed.
+- Day 6: NumPy and Pandas Fundamentals – Completed.
+- Day 7: Matplotlib Fundamentals – Completed.
