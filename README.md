@@ -205,6 +205,43 @@ AI-Learning/
 
 **Outcome:** Successfully completed Matplotlib fundamentals with practical implementation and documentation.
 
+### Day 8 – December 27, 2026: Introduction to Machine Learning
+
+1. **Introduction to Machine Learning**
+   - Learned what Machine Learning is and how it enables computers to learn from data.
+   - Understood the relationship between Artificial Intelligence, Machine Learning and Deep Learning.
+   - Learned the basic Machine Learning workflow.
+
+2. **Machine Learning Fundamentals**
+   - Understood Training Data and Testing Data.
+   - Learned how data is used to train and evaluate ML models.
+   - Explored real-world applications of Machine Learning.
+
+3. **Types of Machine Learning**
+   - Learned Supervised Learning using labelled data.
+   - Learned Unsupervised Learning using unlabelled data.
+   - Understood Reinforcement Learning through rewards and penalties.
+   - Explored practical examples of each learning type.
+
+4. **Classification vs Regression**
+   - Learned Classification for predicting categories such as Pass/Fail and Fraud/Legitimate.
+   - Learned Regression for predicting numerical values such as house prices and monthly sales revenue.
+   - Understood the key differences between Classification and Regression.
+
+5. **Machine Learning in DevOps**
+   - Explored AIOps and its applications.
+   - Understood anomaly detection, predictive monitoring and log analysis.
+   - Learned how ML can help optimise infrastructure resources.
+
+6. **Knowledge Assessment**
+   - Completed MCQ assessments covering previous Python libraries and Machine Learning fundamentals.
+   - NumPy, Pandas and Matplotlib revision: 5/5.
+   - Machine Learning introduction: 5/5.
+   - Types of Machine Learning: 5/5.
+   - Classification vs Regression: 4/5.
+
+**Outcome:** Successfully completed the introduction to Machine Learning, understood its fundamental concepts and learning types, and established a foundation for practical ML implementation.
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
@@ -222,3 +259,4 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 - Day 5: Mathematics and Statistics Fundamentals – Completed.
 - Day 6: NumPy and Pandas Fundamentals – Completed.
 - Day 7: Matplotlib Fundamentals – Completed.
+- Day 8: Introduction to Machine Learning – Completed.
