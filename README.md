@@ -242,6 +242,50 @@ AI-Learning/
 
 **Outcome:** Successfully completed the introduction to Machine Learning, understood its fundamental concepts and learning types, and established a foundation for practical ML implementation.
 
+### Day 9 – December 28, 2026: Practical Machine Learning with Scikit-learn
+
+1. **Introduction to Scikit-learn**
+   - Installed Scikit-learn 1.10.0 in the Python virtual environment.
+   - Learned how Scikit-learn is used to build Machine Learning models.
+   - Explored the basic Machine Learning implementation workflow.
+
+2. **Linear Regression**
+   - Implemented the first Machine Learning model using Linear Regression.
+   - Used study hours as input features and student marks as target values.
+   - Learned how to create a model using `LinearRegression()`.
+   - Trained the model using `fit()`.
+   - Generated predictions using `predict()`.
+   - Predicted student marks based on study hours.
+
+3. **Training and Testing Data**
+   - Learned the importance of separating training and testing datasets.
+   - Used `train_test_split()` from `sklearn.model_selection`.
+   - Implemented an 80:20 training and testing data split.
+   - Understood the `test_size` parameter.
+   - Learned how `random_state` makes dataset splitting reproducible.
+
+4. **Model Evaluation**
+   - Learned how to evaluate regression models using R² score.
+   - Understood Mean Absolute Error (MAE).
+   - Used `r2_score()` to evaluate predictions.
+   - Used `mean_absolute_error()` to calculate prediction errors.
+   - Evaluated model performance using unseen testing data.
+   - Achieved an R² score of approximately 0.99848 and MAE of 1.25.
+
+5. **Practical Implementation**
+   - Created `Python/sklearn_basics.py`.
+   - Implemented Linear Regression, model training and predictions.
+   - Implemented training and testing dataset separation.
+   - Evaluated model performance using R² score and MAE.
+
+6. **Knowledge Assessment**
+   - Completed MCQ assessments covering Scikit-learn and Machine Learning fundamentals.
+   - Initial assessment: 4/5.
+   - Training and Testing Data assessment: 5/5.
+   - Final score: 5/5 (100%).
+
+**Outcome:** Successfully implemented the first Machine Learning model using Scikit-learn, learned Linear Regression, separated training and testing datasets, and evaluated predictions using R² score and MAE.
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
@@ -260,3 +304,4 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 - Day 6: NumPy and Pandas Fundamentals – Completed.
 - Day 7: Matplotlib Fundamentals – Completed.
 - Day 8: Introduction to Machine Learning – Completed.
+- Day 9: Practical Machine Learning with Scikit-learn – Completed.
