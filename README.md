@@ -286,6 +286,29 @@ AI-Learning/
 
 **Outcome:** Successfully implemented the first Machine Learning model using Scikit-learn, learned Linear Regression, separated training and testing datasets, and evaluated predictions using R² score and MAE.
 
+### Day 10 – December 29, 2026: Logistic Regression Classification
+
+1. **Introduction to Classification**
+   - Learned classification and regression differences.
+   - Understood binary classification and class predictions.
+
+2. **Logistic Regression**
+   - Learned Logistic Regression fundamentals.
+   - Practised model training and predictions using Scikit-learn.
+   - Understood `fit()` and `predict()`.
+
+3. **Model Evaluation**
+   - Practised Accuracy, Precision, Recall and F1-score.
+   - Generated a Classification Report.
+   - Created and interpreted a Confusion Matrix.
+
+4. **Practical Implementation**
+   - Created `Python/logistic_regression.py`.
+   - Generated a binary classification dataset using `make_classification()`.
+   - Split 1,000 samples into training and testing datasets.
+   - Trained and evaluated a Logistic Regression model.
+   - Achieved 93% accuracy.
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
@@ -305,3 +328,5 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 - Day 7: Matplotlib Fundamentals – Completed.
 - Day 8: Introduction to Machine Learning – Completed.
 - Day 9: Practical Machine Learning with Scikit-learn – Completed.
+- Day 10: Logistic Regression Classification – Completed.
+
