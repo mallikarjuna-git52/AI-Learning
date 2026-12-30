@@ -309,6 +309,28 @@ AI-Learning/
    - Trained and evaluated a Logistic Regression model.
    - Achieved 93% accuracy.
 
+### Day 11 – December 30, 2026: Supervised Learning
+
+1. **Introduction to Supervised Learning**
+   - Revised Supervised Learning fundamentals.
+   - Understood how models learn from labelled datasets.
+
+2. **Features and Labels**
+   - Learned Features (X) and Labels (y).
+   - Understood the role of input features and target labels in model training.
+
+3. **Regression vs Classification**
+   - Revised the differences between Regression and Classification.
+   - Understood their applications in supervised learning.
+
+4. **Knowledge Assessment**
+   - Completed the introductory Supervised Learning assessment.
+   - Achieved 5/5.
+
+**Status:** Day 11 In Progress.
+
+**Pending:** Detailed Supervised Learning concepts, workflow and practical implementation using Scikit-learn.
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
