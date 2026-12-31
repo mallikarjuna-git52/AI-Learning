@@ -331,6 +331,31 @@ AI-Learning/
 
 **Pending:** Detailed Supervised Learning concepts, workflow and practical implementation using Scikit-learn.
 
+### Day 12 – December 31, 2026: Supervised Learning (Continuation)
+
+1. **Supervised Learning Workflow**
+   - Learned the steps involved in the supervised learning workflow.
+   - Understood how labelled data is used to train ML models.
+
+2. **Training and Testing Data**
+   - Understood why datasets are split into training and testing data.
+   - Learned how testing data evaluates model performance on unseen data.
+
+3. **Model Training and Prediction**
+   - Learned `model.fit()` for training models.
+   - Learned `model.predict()` for generating predictions.
+   - Understood the purpose of `train_test_split()` and `model.score()`.
+
+4. **Knowledge Assessment**
+   - Completed the knowledge assessment.
+   - Answered all MCQs correctly.
+
+**Status:** Day 12 In Progress.
+
+**Pending:** Practical implementation of Supervised Learning using Scikit-learn.
+
+- Day 12: Supervised Learning workflow and fundamentals – Completed.
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
@@ -351,4 +376,5 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 - Day 8: Introduction to Machine Learning – Completed.
 - Day 9: Practical Machine Learning with Scikit-learn – Completed.
 - Day 10: Logistic Regression Classification – Completed.
+- Day 11: Supervised Learning fundamentals – Completed.
 
