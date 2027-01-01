@@ -167,22 +167,6 @@ Build strong foundations in Artificial Intelligence, Machine Learning, Deep Lear
 
 ---
 
-## Progress Tracking
-
-| Phase | Topic | Status |
-|---|---|---|
-| 1 | AI Fundamentals | Completed |
-| 2 | Python for AI | In Progress |
-| 3 | Mathematics and Statistics | Completed |
-| 4 | Machine Learning | Pending |
-| 5 | Deep Learning | Pending |
-| 6 | Generative AI and LLMs | Pending |
-| 7 | Prompt Engineering | Pending |
-| 8 | RAG | Pending |
-| 9 | AI Agents | Pending |
-| 10 | Application Development and Deployment | Pending |
-| 11 | Hands-on Projects and Portfolio | Pending |
-
 ## Daily Learning Target
 
 - AI learning: 30 minutes per day.

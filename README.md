@@ -327,10 +327,6 @@ AI-Learning/
    - Completed the introductory Supervised Learning assessment.
    - Achieved 5/5.
 
-**Status:** Day 11 In Progress.
-
-**Pending:** Detailed Supervised Learning concepts, workflow and practical implementation using Scikit-learn.
-
 ### Day 12 – December 31, 2026: Supervised Learning (Continuation)
 
 1. **Supervised Learning Workflow**
@@ -350,11 +346,32 @@ AI-Learning/
    - Completed the knowledge assessment.
    - Answered all MCQs correctly.
 
-**Status:** Day 12 In Progress.
+### Day 13 – January 1, 2027: Practical Supervised Learning
 
-**Pending:** Practical implementation of Supervised Learning using Scikit-learn.
+1. **Dataset Loading and Preparation**
+   - Loaded the Iris labelled dataset using Scikit-learn.
+   - Understood features (`X`) and target labels (`y`).
+   - Explored dataset shape, feature names, and target classes.
 
-- Day 12: Supervised Learning workflow and fundamentals – Completed.
+2. **Training and Testing Data**
+   - Practised `train_test_split()` with an 80:20 split.
+   - Used `random_state=42` for reproducibility.
+   - Used `stratify=y` to maintain class distribution.
+   - Created 120 training samples and 30 testing samples.
+
+3. **Model Training and Prediction**
+   - Implemented a Decision Tree Classifier using `DecisionTreeClassifier()`.
+   - Trained the model using `model.fit()`.
+   - Generated predictions using `model.predict()`.
+
+4. **Model Evaluation**
+   - Evaluated model performance using accuracy, confusion matrix, precision, recall, and F1-score.
+   - Achieved 93.33% accuracy (28 out of 30 correct predictions).
+   - Understood how the confusion matrix identifies correct and incorrect predictions.
+
+5. **Knowledge Assessment**
+   - Completed the knowledge assessment.
+   - Answered all MCQs correctly (5/5).
 
 ## Projects
 
@@ -377,4 +394,6 @@ Build practical AI skills and develop the ability to design, build, and deploy A
 - Day 9: Practical Machine Learning with Scikit-learn – Completed.
 - Day 10: Logistic Regression Classification – Completed.
 - Day 11: Supervised Learning fundamentals – Completed.
+- Day 12: Supervised Learning workflow and fundamentals – Completed.
+- Day 13: Practical Supervised Learning using Scikit-learn – Completed.
 
