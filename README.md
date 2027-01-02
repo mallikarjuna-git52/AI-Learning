@@ -373,6 +373,36 @@ AI-Learning/
    - Completed the knowledge assessment.
    - Answered all MCQs correctly (5/5).
 
+### Day 14 – January 2, 2027: Unsupervised Learning
+
+1. **Introduction to Unsupervised Learning**
+   - Understood Unsupervised Learning and its applications.
+   - Compared Supervised Learning and Unsupervised Learning.
+   - Learned how unlabeled data is used to discover hidden patterns.
+
+2. **Types of Unsupervised Learning**
+   - Learned Clustering, Association, and Dimensionality Reduction.
+   - Understood real-world applications of each technique.
+   - Explored K-Means, DBSCAN, Hierarchical Clustering, Apriori, and PCA.
+
+3. **K-Means Clustering**
+   - Implemented K-Means using Scikit-learn.
+   - Practised `KMeans()` with `n_clusters=3`, `random_state=42`, and `n_init=10`.
+   - Performed customer segmentation using age and income data.
+   - Generated cluster predictions and identified cluster centers.
+
+4. **Feature Scaling**
+   - Understood why feature scaling is important for distance-based algorithms.
+   - Implemented `StandardScaler()` using Scikit-learn.
+   - Practised `fit_transform()` to standardize customer data.
+   - Used `inverse_transform()` to convert cluster centers back to original units.
+   - Compared scaled and original cluster centers.
+
+5. **Knowledge Assessment**
+   - Completed the knowledge assessment.
+   - Answered 5 out of 6 MCQs correctly.
+   - Improved understanding of K-Means, Association, PCA, and Feature Scaling.
+
 ## Projects
 
 Hands-on projects and experiments will be added as learning progresses.
